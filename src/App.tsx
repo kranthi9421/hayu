@@ -1323,8 +1323,8 @@
 
 const App = () => {
   return (
-    <div>
-      Hayu
+    <div className="bg-amber-600">
+      <span className="text-white">Hayu is king</span>
     </div>
   );
 };
